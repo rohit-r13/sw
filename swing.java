@@ -11,7 +11,7 @@ class frameinfo{
        j.setVisible(true);  
        j.setLayout(null);
  
-JButton Back = new JButton("Back");
+JButton Back = new JButton("return");
 Back.setBounds(650,250,100,40);
 j.add(Back);
  
